@@ -1,0 +1,42 @@
+[
+  {
+    "id": "forest_focus",
+    "title": "Forest Focus",
+    "tag": "Focus",
+    "duration": 228,
+    "image": "assets/images/forest.jpg",
+    "audio": "assets/audio/forest.mp3",
+    "description": "A calm forest environment to help you focus.",
+    "recipe": ["Breeze", "Warm Light", "Mist"]
+  },
+  {
+    "id": "ocean_calm",
+    "title": "Ocean Calm",
+    "tag": "Calm",
+    "duration": 618,
+    "image": "assets/images/ocean.jpg",
+    "audio": "assets/audio/ocean.mp3",
+    "description": "Soft rolling waves for emotional reset and balance.",
+    "recipe": ["Soft Rain", "Blue Horizon", "Sea Drift"]
+  },
+  {
+    "id": "night_sleep",
+    "title": "Night Sleep",
+    "tag": "Sleep",
+    "duration": 609,
+    "image": "assets/images/night.jpg",
+    "audio": "assets/audio/night.mp3",
+    "description": "Gentle nighttime ambience to help your mind settle.",
+    "recipe": ["Binaural", "Dim Glow", "Still Air"]
+  },
+  {
+    "id": "sunrise_reset",
+    "title": "Sunrise Reset",
+    "tag": "Reset",
+    "duration": 300,
+    "image": "assets/images/sunrise.jpg",
+    "audio": "assets/audio/sunrise.mp3",
+    "description": "A soft dawn-inspired soundscape for a fresh start.",
+    "recipe": ["Warm Light", "Birdsong", "Gentle Breeze"]
+  }
+]
