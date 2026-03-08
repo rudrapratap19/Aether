@@ -2,6 +2,11 @@
 
 A production-style calm session app built with Flutter.
 
+## Demo Video
+
+Watch the demo here:
+ [demo video](https://drive.google.com/file/d/1EllHAk4MgTbX6qmKqaDTMLJExwQrG98s/view?usp=sharing)
+
 ## Experience Flow
 
 Ambience Library → Ambience Details → Session Player → Reflection Journal → Journal History
